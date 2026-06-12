@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokédex — Colección Premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="hero">
+    <nav class="hero__nav">
+      <div class="hero__brand">
+        <span class="hero__logo" aria-hidden="true"></span>
+        <span class="hero__brand-text">Pokédex</span>
+      </div>
+      <span class="hero__badge">Live · PokéAPI</span>
+    </nav>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow">Colección curada</p>
+      <h1 class="hero__title">Descubre tu equipo<br><span class="hero__title-accent">Pokémon</span></h1>
+      <p class="hero__subtitle">
+        Tarjetas interactivas con arte oficial, tipos, stats y descripciones en tiempo real.
+      </p>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="search-panel" aria-label="Buscar Pokémon">
+      <div class="search-panel__inner">
+        <label class="search-panel__label" for="search">Explorar colección</label>
+        <div class="search-panel__field">
+          <svg class="search-panel__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+            <path d="M20 20L16.5 16.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <input
+            type="search"
+            id="search"
+            class="search-panel__input"
+            placeholder="Busca por nombre, tipo, número o descripción…"
+            autocomplete="off"
+          >
+        </div>
+        <p id="search-results" class="search-panel__count" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <ul id="pokemon-list" class="pokemon-grid" aria-label="Lista de Pokémon"></ul>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__text">Hecho con datos de <a href="https://pokeapi.co/" target="_blank" rel="noopener noreferrer">PokéAPI</a></p>
+      <p class="footer__note">10 Pokémon seleccionados · IDs fijos</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
